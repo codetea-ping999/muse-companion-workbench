@@ -1,0 +1,32 @@
+{
+  "repo": "fuzionix/muse-os",
+  "url": "https://github.com/fuzionix/muse-os",
+  "branch": "main",
+  "commit": "75a2db232f9c111eaa60b4991f9b620d56e622d2",
+  "readme": "README.md",
+  "license": "MIT",
+  "release": {
+    "tag": "1.0.0",
+    "url": "https://github.com/fuzionix/muse-os/releases/tag/1.0.0",
+    "commit": "4e5027d8f0c186f173008d733d1f6b3e32abba4e",
+    "published_at": "2026-12-27T07:03:50Z",
+    "prerelease": false
+  },
+  "archived": false,
+  "reviewed_at_utc": "2026-12-30T15:49:03+00:00",
+  "review_scope": "Public README, BUILD.md, SPEC.md, LICENSE and repository tree metadata only. Documentation reference; no runnable implementation files in reviewed tree.",
+  "supplementary_sources": [
+    "BUILD.md",
+    "SPEC.md",
+    "LICENSE"
+  ],
+  "role": "desktop-ui-reference-not-operating-system",
+  "claims": {
+    "workspace_reference": "About 74.99 GiB quota is half of the reference measured runtime filesystem (~149.98 GiB); not actual account cloud allotment or guaranteed capacity.",
+    "upload_reference": "256 MiB per file reference; not a current actual platform or account guarantee.",
+    "terminal": "Allowlisted virtual operations; no actual shell, SSH, arbitrary code or host writes.",
+    "crypto_display": "not established by reviewed documentation",
+    "usage_limit_notifications": "not established by reviewed documentation",
+    "runtime": "not executed"
+  }
+}

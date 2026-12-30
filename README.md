@@ -6,6 +6,8 @@
 
 A reference-only review kit for three public document packages from `hosinosoraka`: emotion design v1.0, memory design v2.0, and wardrobe v0.1. The upstream author is not assumed to be this project's user. This kit does not reproduce upstream instructions/templates or imply an affiliation. No repository-wide open-source license was detected on the three reviewed trees; contact the respective rights holders before distributing their materials.
 
+Supplemental interface reference: [Muse desktop UI and read-only review](docs/MUSE_DESKTOP.md). Not a fourth runtime package, not a real OS or cloud-capacity entitlement; original three-source CLI unchanged.
+
 ```mermaid
 flowchart LR
  A[Explicit user choice] --> B[Optional fictional expression]
